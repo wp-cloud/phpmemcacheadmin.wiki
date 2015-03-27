@@ -1,5 +1,3 @@
-<h2>Feature list</h2>
-
 <h4>Statistics</h4>
 <ul><li>Stats for each or all memcached servers, items, evicted, reclaimed ...<br>
 </li><li>Stats for every command : set, get, delete, incr, decr, cas ...<br>
